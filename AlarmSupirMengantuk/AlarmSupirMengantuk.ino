@@ -1,4 +1,8 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/vQ51hW2Ryzo
+ * Channel: Sagalana - https://www.youtube.com/@sagalana8347
+ */
+/*
  * Alarm Supir Mengantuk — ESP32 + MPU6050 + Buzzer
  *
  * Sensor MPU6050 (modul GY-521) dipasang datar di atas ikat kepala,
