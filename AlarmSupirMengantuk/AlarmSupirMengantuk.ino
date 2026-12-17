@@ -1,5 +1,6 @@
 /*
  * Video YouTube (Short): https://youtube.com/shorts/vQ51hW2Ryzo
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=-ki0VHDL2zw
  * Channel: Sagalana - https://www.youtube.com/@sagalana8347
  */
 /*
