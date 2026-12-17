@@ -6,7 +6,8 @@ dari arah gravitasi. Bila kepala menunduk melewati 25 derajat
 terus-menerus selama 1,5 detik, buzzer dan LED menyala sampai
 kepala tegak lagi di bawah 15 derajat.
 
-Video: https://youtube.com/shorts/vQ51hW2Ryzo
+Video Short: https://youtube.com/shorts/vQ51hW2Ryzo
+Video tutorial lengkap: https://www.youtube.com/watch?v=-ki0VHDL2zw
 
 **Penting:** alat ini hanya pengingat, bukan alat medis dan bukan
 pengganti tidur. Mengantuk saat menyetir = berhenti dan istirahat.
